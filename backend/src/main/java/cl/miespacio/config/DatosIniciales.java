@@ -42,7 +42,7 @@ public class DatosIniciales implements CommandLineRunner {
         this.adminEmail = adminEmail;
         this.adminPassword = adminPassword;
     }
-
+    
     @Override
     public void run(String... args) {
         crearAdministrador();

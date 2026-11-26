@@ -13,7 +13,7 @@ import java.time.LocalDateTime;
 public final class Dtos {
     private Dtos() {
     }
-
+     //registro 
     public record RegistroRequest(
             @NotBlank(message = "El nombre es obligatorio.")
             @Size(min = 3, max = 100, message = "El nombre debe tener entre 3 y 100 caracteres.") String nombre,
