@@ -90,7 +90,7 @@ public final class Dtos {
 
     public record CotizacionUpdateRequest(
             @Size(min = 10, max = 200, message = "El mensaje debe tener entre 10 y 200 caracteres.") String mensaje,
-            EstadoCotizacion estado) {
+            EstadoCotizacion  estado) {
     }
 
     public record CotizacionResponse(Long id, Long servicioId, String servicioNombre, String usuarioNombre,
